@@ -70,3 +70,5 @@ representation in the simulator.
 Gowthaman N.
 B.E. Electronics and Communication Engineering
 II ECE B
+## Objectives
+To design and implement an automatic temperature-based fan control system that controls fan speed or operation according to the surrounding temperature withoutt human intervention 
